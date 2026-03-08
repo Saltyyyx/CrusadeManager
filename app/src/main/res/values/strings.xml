@@ -7,7 +7,12 @@
     <string name="nav_header_desc">Navigation header</string>
     <string name="action_settings">Settings</string>
 
-    <string name="menu_home">Home</string>
-    <string name="menu_gallery">Gallery</string>
-    <string name="menu_slideshow">Slideshow</string>
+    <string name="menu_home">Home</string> <!-- Default-->
+    <string name="menu_gallery">Gallery</string> <!-- Default remove-->
+    <string name="menu_slideshow">Slideshow</string> <!-- Default remove-->
+    <string name="menu_orderOfBattle">Order Of Battle</string>
+    <string name="menu_crusadeCards">Crusade Cards</string>
+    <string name="menu_requisitionLog">Requisition Log</string>
+    <string name="menu_crusadeArmy">Crusade Army</string>
+    <string name="menu_battleReports">Battle Reports</string> <!-- Optional-->
 </resources>

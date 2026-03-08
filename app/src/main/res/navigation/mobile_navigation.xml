@@ -12,10 +12,10 @@
         tools:layout="@layout/fragment_home" />
 
     <fragment
-        android:id="@+id/nav_gallery"
-        android:name="com.example.crusademanager.ui.gallery.GalleryFragment"
-        android:label="@string/menu_gallery"
-        tools:layout="@layout/fragment_gallery" />
+        android:id="@+id/nav_orderOfBattle"
+        android:name="com.example.crusademanager.ui.orderOfBattle.OrderOfBattleFragment"
+        android:label="@string/menu_orderOfBattle"
+        tools:layout="@layout/fragment_orderOfBattle" />
 
     <fragment
         android:id="@+id/nav_slideshow"

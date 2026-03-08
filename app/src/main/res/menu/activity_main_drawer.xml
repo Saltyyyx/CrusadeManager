@@ -9,12 +9,25 @@
             android:icon="@drawable/ic_menu_camera"
             android:title="@string/menu_home" />
         <item
-            android:id="@+id/nav_gallery"
-            android:icon="@drawable/ic_menu_gallery"
-            android:title="@string/menu_gallery" />
-        <item
-            android:id="@+id/nav_slideshow"
+            android:id="@+id/nav_orderOfBattle"
             android:icon="@drawable/ic_menu_slideshow"
-            android:title="@string/menu_slideshow" />
+            android:title="@string/menu_orderOfBattle" />
+        <item
+            android:id="@+id/nav_crusadeCards"
+            android:icon="@drawable/ic_menu_slideshow"
+            android:title="@string/menu_crusadeCards" />
+        <item
+            android:id="@+id/nav_requisitionLog"
+            android:icon="@drawable/ic_menu_slideshow"
+            android:title="@string/menu_requisitionLog" />
+        <item
+            android:id="@+id/nav_crusadeArmy"
+            android:icon="@drawable/ic_menu_slideshow"
+            android:title="@string/menu_crusadeArmy" />
+        <item
+            android:id="@+id/nav_battleReports"
+            android:icon="@drawable/ic_menu_slideshow"
+            android:title="@string/menu_battleReports" />
+
     </group>
 </menu>
